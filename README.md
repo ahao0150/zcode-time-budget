@@ -3,7 +3,7 @@
 让 ZCode 里的模型按任务量决定想多深、走多快。每轮对话注入时间预算，会话开始时注入节奏规则，专治 GLM-5.4 的"雷霆大思考"。
 
 ```text
-zcode-time-budget/          ← 插件市场根目录，添加市场时粘贴这一层的路径
+zcode-time-budget/          ← 市场根目录（本地安装时粘贴这一层的路径）
 ├── LICENSE
 ├── marketplace.json
 └── time-budget/            ← 插件源码
@@ -21,9 +21,11 @@ zcode-time-budget/          ← 插件市场根目录，添加市场时粘贴这
 
 ## 安装
 
-1. ZCode → **插件市场 → 添加 → 添加插件市场**，粘贴本目录（`marketplace.json` 所在的那一层）的路径。
+1. ZCode → **插件市场 → 添加 → 添加插件市场**，填 `ahao0150/zcode-time-budget`（仓库链接 `https://github.com/ahao0150/zcode-time-budget` 也可以），不用先下载。
 2. **个人** → 找到"时间预算" → **安装**。
 3. **新建任务**，随便发一句话，然后问："以 `[时间预算]` 开头的那句话是什么？"
+
+已经下载或克隆了本仓库的话，第 1 步改成粘贴 `marketplace.json` 所在那一层的目录路径。
 
 没装 Node 也能用：Windows 上会自动改用 ZCode 自带的运行时。
 
