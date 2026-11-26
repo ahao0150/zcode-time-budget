@@ -1,0 +1,25 @@
+{
+  "name": "zcode-time-budget",
+  "description": "时间预算插件：让 ZCode 里的模型按任务量控制思考深度和做事节奏。",
+  "plugins": [
+    {
+      "name": "time-budget",
+      "source": "./time-budget",
+      "version": "0.1.1",
+      "author": {
+        "name": "ahao0150&zcode"
+      },
+      "description": "Injects a time budget into every turn so the model thinks and works at a pace that matches the task, instead of over-thinking every step.",
+      "displayName": "时间预算",
+      "displayName_i18n": {
+        "zh-CN": "时间预算",
+        "en": "Time Budget"
+      },
+      "description_i18n": {
+        "en": "Injects a time budget into every turn so the model thinks and works at a pace that matches the task, instead of over-thinking every step.",
+        "zh-CN": "每轮对话注入时间预算，让模型按任务量决定想多深、走多快，专治“雷霆大思考”。"
+      },
+      "category": "productivity"
+    }
+  ]
+}

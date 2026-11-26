@@ -1,0 +1,40 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" rules || \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" rules",
+            "timeoutMs": 8000,
+            "onError": "allow"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" prompt || \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" prompt",
+            "timeoutMs": 8000,
+            "onError": "allow"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" tool || \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" tool",
+            "timeoutMs": 8000,
+            "onError": "allow"
+          }
+        ]
+      }
+    ]
+  }
+}
