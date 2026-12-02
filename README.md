@@ -11,7 +11,7 @@ zcode-time-budget/          ← 市场根目录（本地安装时粘贴这一层
     ├── .zcode-plugin/plugin.json
     ├── README.md           详细说明：行为、配置、排障、已知限制
     ├── hooks/
-    │   ├── hooks.json          三个 hook 的注册
+    │   ├── hooks.json          五个 hook 事件的注册
     │   ├── run-hook.cmd        跨平台启动脚本，负责找到 Node 运行时
     │   ├── time-budget.mjs     主逻辑
     │   └── pace-rules.md       注入给模型的节奏规则
@@ -31,7 +31,7 @@ zcode-time-budget/          ← 市场根目录（本地安装时粘贴这一层
 
 ## 想指定时长
 
-在消息里直接写"限时 20 分钟"。三档默认预算和每轮的提醒节点见[插件说明](time-budget/README.md)。
+在消息里直接写"限时 20 分钟"。四档默认预算和每轮的提醒节点见[插件说明](time-budget/README.md)。
 
 ## 开发
 

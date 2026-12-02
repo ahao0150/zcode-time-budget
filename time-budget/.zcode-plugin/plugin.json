@@ -1,6 +1,6 @@
 {
   "name": "time-budget",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Injects a time budget into every turn so the model thinks and works at a pace that matches the task, instead of over-thinking every step.",
   "description_i18n": {
     "en": "Injects a time budget into every turn so the model thinks and works at a pace that matches the task, instead of over-thinking every step.",

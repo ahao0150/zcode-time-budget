@@ -6,7 +6,7 @@ REM line as a no-op, skips the block, and runs the POSIX part at the bottom of t
 REM The launcher only locates a Node runtime and runs time-budget.mjs. If none is found it
 REM exits 0 quietly, so a missing runtime never blocks the session or a tool call.
 REM
-REM Usage: run-hook.cmd rules, prompt, tool or doctor
+REM Usage: run-hook.cmd rules, prompt, pretool, tool, toolfail or doctor
 REM Runtime lookup order:
 REM   1. ZCODE_TIME_BUDGET_NODE    a node executable you chose (path)
 REM   2. node on PATH

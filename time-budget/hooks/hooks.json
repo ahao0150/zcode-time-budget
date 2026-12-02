@@ -24,12 +24,37 @@
         ]
       }
     ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Agent|Task|WebFetch|WebSearch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" pretool || \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" pretool",
+            "timeoutMs": 8000,
+            "onError": "allow"
+          }
+        ]
+      }
+    ],
     "PostToolUse": [
       {
         "hooks": [
           {
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" tool || \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" tool",
+            "timeoutMs": 8000,
+            "onError": "allow"
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" toolfail || \"${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd\" toolfail",
             "timeoutMs": 8000,
             "onError": "allow"
           }
